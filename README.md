@@ -24,8 +24,3 @@ It covers different types of functions such as simple functions, functions with 
 
 6. **Even/Odd Checker Function**  
    - `isEven(num)` → Checks if a number is even or odd and returns the result.
-
----
-
-## 📂 File Structure
-
