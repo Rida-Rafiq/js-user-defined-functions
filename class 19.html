@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Defined Functions</title>
+</head>
+<body>
+    <h1>User Defined Functions in JavaScript</h1>
+
+    <script>
+        // 1) Simple Function
+        function sayHEY() {
+            console.log("HEY! MAM");
+        }
+        sayHEY();
+
+        // 2) Function with Parameter
+        function greet(name) {
+            console.log("Salam my name is " + name);
+        }
+        greet("Rida");
+        greet("Rafiq");
+
+        // 3) Function with Return Value
+        function add(a, b) {
+            return a + b;
+        }
+        let result = add(9, 99);
+        console.log("Addition Result = " + result);
+
+        // 4) Function without Parameter 
+        function addition() {
+            const aa = 33;
+            const bb = 99;
+            console.log("Sum = " + (aa + bb));
+        }
+        addition();
+
+        // 5) Function with Default Parameter
+        function welcome(name = "Ajuba") {
+            console.log("Welcome " + name);
+        }
+        welcome();        
+        welcome("Rida");  
+        // 6) Function to check EVEN / ODD
+        function isEven(num) {
+            if (num % 2 === 0) {
+                return "Even";
+            } else {
+                return "Odd";
+            }
+        }
+        console.log("7 is " + isEven(7));
+        console.log("10 is " + isEven(10));
+    </script>
+</body>
+</html>
